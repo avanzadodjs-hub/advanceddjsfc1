@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdvancedDJs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a, #2b2b2b);
+      color: #f5f5f5;
+      text-align: center;
+    }
+    header {
+      padding: 80px 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header h1 {
+      font-size: 3.5em;
+      margin: 0;
+    }
+    header h2 {
+      font-size: 1.5em;
+      font-weight: normal;
+      margin-top: 10px;
+      color: #d4af37;
+    }
+    .djs {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+    .dj {
+      width: 40%;
+      min-width: 280px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      margin: 10px;
+    }
+    .dj h3 {
+      margin: 0;
+      font-size: 1.8em;
+      color: #ff4d4d;
+    }
+    .dj p {
+      margin-top: 10px;
+      font-size: 1.1em;
+      background: linear-gradient(to right, #00c6ff, #ff6a00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    section {
+      padding: 60px 20px;
+    }
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #ffd700;
+    }
+    .contacto button {
+      display: block;
+      margin: 15px auto;
+      padding: 15px 30px;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s;
+      color: #fff;
+    }
+    .contacto button:hover {
+      transform: scale(1.05);
+    }
+    .whatsapp { background: #25D366; }
+    .email { background: #e63946; }
+    .instagram { background: linear-gradient(45deg, #fd1d1d, #833ab4, #fcb045); }
+    footer {
+      background: #111;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+    audio {
+      margin-top: 20px;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AdvancedDJs</h1>
+    <h2>“Donde la música y el estilo se encuentran”</h2>
+    <div class="djs">
+      <div class="dj">
+        <h3>Cristian Páez DJ</h3>
+        <p>Progressive House • Melodic House • Techno</p>
+      </div>
+      <div class="dj">
+        <h3>Víctor Fernández DJ</h3>
+        <p>Indie Dance • Trance • House</p>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Presentación</h2>
+    <p>“Soy DJ apasionado por crear experiencias únicas donde la música y el estilo se encuentran. Mi especialidad son los géneros Electro, Dance y Pop, que hacen vibrar cada fiesta y evento con la mejor energía.”</p>
+    <p>“Además, contamos con iluminación profesional con cabezales móviles y luces LED, junto a un sistema de sonido de alta calidad YAMAHA, garantizando un show completo, moderno y de alto nivel.”</p>
+    <p>“También realizamos eventos con música popular y ritmos latinos de diferentes géneros, ideales para ocasiones especiales, creando una experiencia única y emocionante para todos los invitados.”</p>
+  </section>
+
+  <section>
+    <h2>Nuestra Música</h2>
+    <audio controls>
+      <source src="track1.mp3" type="audio/mpeg">
+      Tu navegador no soporta el reproductor de audio.
+    </audio>
+  </section>
+
+  <section class="contacto">
+    <h2>Contacto</h2>
+    <a href="https://wa.me/543584820903"><button class="whatsapp">WhatsApp Cristian</button></a>
+    <a href="https://wa.me/543584871451"><button class="whatsapp">WhatsApp Victor</button></a>
+    <a href="mailto:avanzadodjs@gmail.com"><button class="email">Email</button></a>
+    <a href="https://instagram.com/advanceddjs"><button class="instagram">Instagram</button></a>
+  </section>
+
+  <footer>
+    © 2025 AdvancedDJs · Electro • Dance • Pop
+  </footer>
+</body>
+</html>
